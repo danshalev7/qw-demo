@@ -1,0 +1,5 @@
+{
+  "name": "QueryWeaver Demo",
+  "description": "An interactive demo of QueryWeaver, a text-to-SQL solution that uses knowledge graphs to bridge business language and complex database structures for enterprise applications.",
+  "requestFramePermissions": []
+}
